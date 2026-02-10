@@ -1119,7 +1119,7 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
                             <div style="margin-bottom: 1.5rem;">
                                 <label style="display: block; margin-bottom: 0.75rem; font-weight: 500; color: var(--text-primary);">
                                     Would you consider paying $2/month for ZooMinder? <span style="color: var(--teal-primary);">*</span>
-                                    <span onclick="document.getElementById('pricingDialog').showModal()" style="display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 50%; background: rgba(0, 188, 212, 0.2); border: 1px solid rgba(0, 188, 212, 0.4); color: var(--teal-primary); font-size: 0.75rem; cursor: pointer; margin-left: 0.4rem; vertical-align: middle;" title="Why do we charge?"><i class="fas fa-question"></i></span>
+                                    <span onclick="openPricingDialog()" style="display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 50%; background: rgba(0, 188, 212, 0.2); border: 1px solid rgba(0, 188, 212, 0.4); color: var(--teal-primary); font-size: 0.75rem; cursor: pointer; margin-left: 0.4rem; vertical-align: middle;" title="Why do we charge?"><i class="fas fa-question"></i></span>
                                 </label>
                                 <div style="display: flex; gap: 2rem; margin-top: 0.75rem;">
                                     <label style="display: flex; align-items: center; cursor: pointer; color: var(--text-secondary);">
@@ -1276,7 +1276,7 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
     <dialog id="pricingDialog" style="max-width: 480px; width: 90%; background: #0f1535; border: 1px solid rgba(0, 188, 212, 0.3); border-radius: 20px; padding: 2rem; color: #fff; backdrop-filter: blur(20px);">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
             <h3 style="margin: 0; font-size: 1.3rem; color: #fff;">Why do we charge for it? <span style="font-size: 1.2rem;">🤔</span></h3>
-            <button onclick="document.getElementById('pricingDialog').close()" style="background: none; border: none; color: var(--text-secondary); font-size: 1.5rem; cursor: pointer; padding: 0; line-height: 1;">&times;</button>
+            <button onclick="closePricingDialog()" style="background: none; border: none; color: var(--text-secondary); font-size: 1.5rem; cursor: pointer; padding: 0; line-height: 1;">&times;</button>
         </div>
         <div style="color: var(--text-secondary); line-height: 1.7; font-size: 0.95rem;">
             <p style="margin-bottom: 1rem;">Building and maintaining an app takes more than just writing code. Even a simple app like ZooMinder requires ongoing care:</p>
@@ -1290,10 +1290,64 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
     </dialog>
 
     <style>
+        #pricingDialog {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.9);
+            margin: 0;
+            opacity: 0;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+        #pricingDialog[open] {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+        }
+        #pricingDialog.closing {
+            opacity: 0;
+            transform: translate(-50%, -50%) scale(0.9);
+        }
         #pricingDialog::backdrop {
+            background: rgba(0, 0, 0, 0);
+            backdrop-filter: blur(0px);
+            transition: background 0.3s ease, backdrop-filter 0.3s ease;
+        }
+        #pricingDialog[open]::backdrop {
             background: rgba(0, 0, 0, 0.6);
             backdrop-filter: blur(4px);
         }
+        #pricingDialog.closing::backdrop {
+            background: rgba(0, 0, 0, 0);
+            backdrop-filter: blur(0px);
+        }
     </style>
+
+    <script>
+        function openPricingDialog() {
+            const dialog = document.getElementById('pricingDialog');
+            dialog.showModal();
+        }
+
+        function closePricingDialog() {
+            const dialog = document.getElementById('pricingDialog');
+            dialog.classList.add('closing');
+            setTimeout(() => {
+                dialog.close();
+                dialog.classList.remove('closing');
+            }, 300);
+        }
+
+        // Also handle closing with Escape key or clicking backdrop
+        document.getElementById('pricingDialog').addEventListener('cancel', function(e) {
+            e.preventDefault();
+            closePricingDialog();
+        });
+
+        document.getElementById('pricingDialog').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closePricingDialog();
+            }
+        });
+    </script>
 
 </body></html>
