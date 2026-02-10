@@ -889,6 +889,7 @@
             <ul class="nav-links">
                 <li><a href="#features">Features</a></li>
                 <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#early-access">Feedback</a></li>
                 <li><a href="policy.html">Privacy</a></li>
             </ul>
         </div>
@@ -904,8 +905,8 @@
                 <p>
 ZooMinder helps you manage your pet's medications and treatments with smart reminders, detailed tracking, and premium features designed for pet parents who care.                </p>
                 <div class="cta-buttons">
-                    <a href="#early-access" class="btn btn-primary">
-                        <i class="fas fa-rocket"></i> Join the Beta
+                    <a href="https://play.google.com/store/apps/details?id=com.krlz.zoominder&hl=en" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        <i class="fab fa-google-play"></i> Get it on Google Play
                     </a>
                 </div>
             </div>
@@ -1100,9 +1101,9 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
     <!-- Early Access Section -->
     <section id="early-access" class="premium">
         <div class="premium-container aos-init" data-aos="zoom-in">
-            <span class="premium-badge">Beta Program</span>
-            <h2>Join the <span class="gradient-text">Beta</span></h2>
-            <p>Get early access and help make ZooMinder better.</p>
+            <span class="premium-badge">We'd Love to Hear From You</span>
+            <h2>Share Your <span class="gradient-text">Feedback</span></h2>
+            <p>Help us make ZooMinder better for you and your pets.</p>
 
             <div class="row justify-content-center mt-5">
                 <div class="col-lg-8">
@@ -1135,7 +1136,7 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
                                 <label style="display: block; margin-bottom: 0.5rem; font-weight: 500; color: var(--text-primary);">
                                     Comments (Optional)
                                 </label>
-                                <textarea id="userComments" rows="4" placeholder="Any thoughts or questions?" style="width: 100%; padding: 0.75rem 1rem; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(0, 188, 212, 0.3); border-radius: 8px; color: var(--text-primary); font-size: 1rem; resize: vertical;"></textarea>
+                                <textarea id="userComments" rows="4" placeholder="What do you like? What could be better? Any feature requests?" style="width: 100%; padding: 0.75rem 1rem; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(0, 188, 212, 0.3); border-radius: 8px; color: var(--text-primary); font-size: 1rem; resize: vertical;"></textarea>
                             </div>
 
                             <div id="formMessage" style="display: none; margin-bottom: 1rem;">
@@ -1143,7 +1144,7 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
                             </div>
 
                             <button type="submit" id="submitBtn" class="btn btn-primary" style="width: 100%; padding: 1rem; font-size: 1.1rem;">
-                                <i class="fas fa-paper-plane"></i> Count Me In!
+                                <i class="fas fa-paper-plane"></i> Send Feedback
                             </button>
                         </form>
                     </div>
@@ -1236,7 +1237,7 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
                 alert.style.background = 'rgba(34, 197, 94, 0.2)';
                 alert.style.border = '1px solid rgba(34, 197, 94, 0.5)';
                 alert.style.color = '#86efac';
-                alert.innerHTML = '<i class="fas fa-check-circle"></i> You\'re in! Thanks for joining our beta program. We\'ll reach out soon with next steps.';
+                alert.innerHTML = '<i class="fas fa-check-circle"></i> Thank you for your feedback! Your input helps us make ZooMinder better.';
 
                 // Reset form
                 document.getElementById('earlyAccessForm').reset();
@@ -1251,7 +1252,7 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
 
             // Restore button
             btn.disabled = false;
-            btn.innerHTML = '<i class="fas fa-paper-plane"></i> Count Me In!';
+            btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Feedback';
 
             // Hide message after 5 seconds
             setTimeout(() => {
