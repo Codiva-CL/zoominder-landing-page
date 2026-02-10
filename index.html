@@ -451,12 +451,15 @@
             padding: 2.5rem;
             border-radius: 20px;
             border: 1px solid rgba(0, 188, 212, 0.2);
-            transition: transform 0.3s ease, background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
             box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
         }
 
+        .feature-card.aos-animate {
+            transition: transform 0.3s ease, background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease !important;
+        }
+
         .feature-card:hover {
-            transform: translateY(-10px);
+            transform: translateY(-10px) !important;
             background: rgba(26, 34, 68, 0.8);
             border-color: var(--teal-primary);
             box-shadow: 0 20px 40px rgba(0, 188, 212, 0.3);
