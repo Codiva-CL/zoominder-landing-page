@@ -1,8 +1,8 @@
 <html lang="en"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZooMinder - Never Miss Your Pet's Medication Again</title>
-    <meta name="description" content="ZooMinder helps pet owners manage medications and treatments with smart reminders, tracking, and premium features for multiple pets.">
+    <title>ZooMinder - Pet Medication Reminder & Tracker App | Free for Android</title>
+    <meta name="description" content="Never miss your pet's medication again. ZooMinder is a free Android app for pet medication reminders, scheduling, and health tracking. Manage meds for dogs, cats, and more.">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
@@ -157,6 +157,22 @@
             --text-primary: #ffffff;
             --text-secondary: #b0b8d4;
             --gradient: linear-gradient(135deg, #00bcd4 0%, #4db6ac 100%);
+        }
+
+        .skip-link {
+            position: absolute;
+            top: -100%;
+            left: 0;
+            padding: 0.75rem 1.5rem;
+            background: var(--teal-primary);
+            color: var(--dark-bg);
+            font-weight: 600;
+            z-index: 1000;
+            transition: top 0.2s;
+        }
+
+        .skip-link:focus {
+            top: 0;
         }
 
         * {
@@ -1084,9 +1100,11 @@
         <div class="liquid-blob blob-2">.</div>
     </div>
 
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
     <!-- Navigation -->
     <header>
-    <nav>
+    <nav aria-label="Main navigation">
         <div class="nav-container">
             <div class="logo">ZooMinder</div>
             <ul class="nav-links">
@@ -1099,7 +1117,7 @@
     </nav>
     </header>
 
-    <main>
+    <main id="main-content">
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-container">
@@ -1111,7 +1129,7 @@
 ZooMinder helps you manage your pet's medications and treatments with smart reminders, detailed tracking, and premium features designed for pet parents who care.                </p>
                 <div class="cta-buttons">
                     <a href="https://play.google.com/store/apps/details?id=com.krlz.zoominder&hl=en" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                        <i class="fab fa-google-play"></i> Get it on Google Play
+                        <i class="fab fa-google-play" aria-hidden="true"></i> Get it on Google Play
                     </a>
                 </div>
             </div>
@@ -1130,7 +1148,7 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
         <div class="features-grid">
             <div class="feature-card aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
                 <div class="feature-icon">
-                    <i class="fas fa-bell"></i>
+                    <i class="fas fa-bell" aria-hidden="true"></i>
                 </div>
                 <h3>Smart Reminders</h3>
                 <p>Get notified when it's time. No more forgetting.</p>
@@ -1138,7 +1156,7 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
 
             <div class="feature-card aos-init aos-animate" data-aos="fade-up" data-aos-delay="200">
                 <div class="feature-icon">
-                    <i class="fas fa-clock"></i>
+                    <i class="fas fa-clock" aria-hidden="true"></i>
                 </div>
                 <h3>Easy Scheduling</h3>
                 <p>Daily, weekly, or custom times. You decide.</p>
@@ -1146,7 +1164,7 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
 
             <div class="feature-card aos-init aos-animate" data-aos="fade-up" data-aos-delay="300">
                 <div class="feature-icon">
-                    <i class="fas fa-chart-line"></i>
+                    <i class="fas fa-chart-line" aria-hidden="true"></i>
                 </div>
                 <h3>Track History</h3>
                 <p>See what you gave and when. Perfect for vet visits.</p>
@@ -1154,7 +1172,7 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
 
             <div class="feature-card aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
                 <div class="feature-icon">
-                    <i class="fas fa-paw"></i>
+                    <i class="fas fa-paw" aria-hidden="true"></i>
                 </div>
                 <h3>Multiple Pets</h3>
                 <p>Manage all your pets in one place.</p>
@@ -1162,7 +1180,7 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
 
             <div class="feature-card aos-init aos-animate" data-aos="fade-up" data-aos-delay="200">
                 <div class="feature-icon">
-                    <i class="fas fa-cloud"></i>
+                    <i class="fas fa-cloud" aria-hidden="true"></i>
                 </div>
                 <h3>Cloud Sync</h3>
                 <p>Access from any device. Always up to date.</p>
@@ -1170,7 +1188,7 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
 
             <div class="feature-card aos-init aos-animate" data-aos="fade-up" data-aos-delay="300">
                 <div class="feature-icon">
-                    <i class="fas fa-shield-alt"></i>
+                    <i class="fas fa-shield-alt" aria-hidden="true"></i>
                 </div>
                 <h3>Secure & Private</h3>
                 <p>Your data is protected and private.</p>
@@ -1289,21 +1307,21 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
                                 <label style="display: block; margin-bottom: 0.5rem; font-weight: 500; color: var(--text-primary);">
                                     Email Address <span style="color: var(--teal-primary);">*</span>
                                 </label>
-                                <input type="email" id="userEmail" required style="width: 100%; padding: 0.75rem 1rem; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(0, 188, 212, 0.3); border-radius: 8px; color: var(--text-primary); font-size: 1rem;">
+                                <input type="email" id="userEmail" required aria-required="true" style="width: 100%; padding: 0.75rem 1rem; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(0, 188, 212, 0.3); border-radius: 8px; color: var(--text-primary); font-size: 1rem;">
                             </div>
 
                             <div style="margin-bottom: 1.5rem;">
                                 <label style="display: block; margin-bottom: 0.75rem; font-weight: 500; color: var(--text-primary);">
                                     Would you consider paying $2/month for ZooMinder? <span style="color: var(--teal-primary);">*</span>
-                                    <span onclick="openPricingDialog()" style="display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 50%; background: rgba(0, 188, 212, 0.2); border: 1px solid rgba(0, 188, 212, 0.4); color: var(--teal-primary); font-size: 0.75rem; cursor: pointer; margin-left: 0.4rem; vertical-align: middle;" title="Why do we charge?"><i class="fas fa-question"></i></span>
+                                    <button type="button" onclick="openPricingDialog()" aria-label="Why do we charge?" style="display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 50%; background: rgba(0, 188, 212, 0.2); border: 1px solid rgba(0, 188, 212, 0.4); color: var(--teal-primary); font-size: 0.75rem; cursor: pointer; margin-left: 0.4rem; vertical-align: middle;" title="Why do we charge?"><i class="fas fa-question" aria-hidden="true"></i></button>
                                 </label>
                                 <div style="display: flex; gap: 2rem; margin-top: 0.75rem;">
                                     <label style="display: flex; align-items: center; cursor: pointer; color: var(--text-secondary);">
-                                        <input type="radio" name="willPay" value="Yes" required style="margin-right: 0.5rem; width: 18px; height: 18px; cursor: pointer;">
+                                        <input type="radio" name="willPay" value="Yes" required aria-required="true" style="margin-right: 0.5rem; width: 18px; height: 18px; cursor: pointer;">
                                         <span style="font-size: 1.1rem;">Yes</span>
                                     </label>
                                     <label style="display: flex; align-items: center; cursor: pointer; color: var(--text-secondary);">
-                                        <input type="radio" name="willPay" value="No" required style="margin-right: 0.5rem; width: 18px; height: 18px; cursor: pointer;">
+                                        <input type="radio" name="willPay" value="No" required aria-required="true" style="margin-right: 0.5rem; width: 18px; height: 18px; cursor: pointer;">
                                         <span style="font-size: 1.1rem;">No</span>
                                     </label>
                                 </div>
@@ -1321,7 +1339,7 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
                             </div>
 
                             <button type="submit" id="submitBtn" class="btn btn-primary" style="width: 100%; padding: 1rem; font-size: 1.1rem;">
-                                <i class="fas fa-paper-plane"></i> Send Feedback
+                                <i class="fas fa-paper-plane" aria-hidden="true"></i> Send Feedback
                             </button>
                         </form>
                     </div>
@@ -1454,7 +1472,7 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
     <dialog id="pricingDialog" aria-labelledby="pricingDialogTitle" style="max-width: 480px; width: 90%; background: #0f1535; border: 1px solid rgba(0, 188, 212, 0.3); border-radius: 20px; padding: 2rem; color: #fff; backdrop-filter: blur(20px);">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
             <h3 id="pricingDialogTitle" style="margin: 0; font-size: 1.3rem; color: #fff;">Why do we charge for it? <span style="font-size: 1.2rem;">🤔</span></h3>
-            <button onclick="closePricingDialog()" style="background: none; border: none; color: var(--text-secondary); font-size: 1.5rem; cursor: pointer; padding: 0; line-height: 1;">&times;</button>
+            <button onclick="closePricingDialog()" aria-label="Close dialog" style="background: none; border: none; color: var(--text-secondary); font-size: 1.5rem; cursor: pointer; padding: 0; line-height: 1;">&times;</button>
         </div>
         <div style="color: var(--text-secondary); line-height: 1.7; font-size: 0.95rem;">
             <p style="margin-bottom: 1rem;">Building and maintaining an app takes more than just writing code. Even a simple app like ZooMinder requires ongoing care:</p>
