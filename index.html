@@ -4,6 +4,130 @@
     <title>ZooMinder - Never Miss Your Pet's Medication Again</title>
     <meta name="description" content="ZooMinder helps pet owners manage medications and treatments with smart reminders, tracking, and premium features for multiple pets.">
 
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zoo-minder.com/">
+    <meta property="og:title" content="ZooMinder - Never Miss Your Pet's Medication Again">
+    <meta property="og:description" content="ZooMinder helps pet owners manage medications and treatments with smart reminders, tracking, and premium features for multiple pets.">
+    <meta property="og:image" content="https://zoo-minder.com/logo-wide.png">
+    <meta property="og:site_name" content="ZooMinder">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ZooMinder - Never Miss Your Pet's Medication Again">
+    <meta name="twitter:description" content="Smart pet medication reminders, scheduling, and tracking.">
+    <meta name="twitter:image" content="https://zoo-minder.com/logo-wide.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <meta name="theme-color" content="#0d9488">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://zoo-minder.com/">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "ZooMinder",
+      "operatingSystem": "Android",
+      "applicationCategory": "HealthApplication",
+      "description": "Pet medication reminder and tracking app for responsible pet owners.",
+      "url": "https://zoo-minder.com/",
+      "image": "https://zoo-minder.com/logo-wide.png",
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free tier — 1 pet, 1 medication"
+        },
+        {
+          "@type": "Offer",
+          "price": "2.00",
+          "priceCurrency": "USD",
+          "description": "Premium — Unlimited pets, medications, and full history"
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ZooMinder",
+      "url": "https://zoo-minder.com/",
+      "logo": "https://zoo-minder.com/logo-wide.png",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "inf.carlos@outlook.com",
+        "contactType": "customer support"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is ZooMinder free to use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes! ZooMinder is free to download and use with cloud sync included for all users. The free plan includes 1 pet, 1 medication per pet, basic reminders, and 7 days of history. For unlimited pets, medications, and full history, you can upgrade to Premium for $2/month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I set medication reminders for multiple pets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely. With ZooMinder Premium, you can add unlimited pets and set individual medication schedules for each one. The free plan supports 1 pet to get you started."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What types of medications and treatments can I track?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can track any type of pet medication or treatment — daily pills, monthly flea and tick prevention, weekly supplements, post-surgery medications, insulin injections, and more. Each medication gets its own custom schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my pet's data secure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All users get encrypted cloud sync so your data is backed up and accessible across devices, while always staying protected and private."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which devices does ZooMinder support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ZooMinder is currently available on Android via the Google Play Store. We're focused on making the Android experience great before expanding to other platforms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I track my pet's medication history?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ZooMinder automatically logs every time you confirm a dose. Free users can view the last 7 days of history. Premium users get complete, unlimited history so you can share accurate records with your vet."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&amp;family=Montserrat:wght@400&amp;display=swap" rel="stylesheet">
 
@@ -573,6 +697,72 @@
             margin: 0;
         }
 
+        /* FAQ */
+        .faq {
+            padding: 6rem 5%;
+        }
+
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .faq-item {
+            background: rgba(26, 34, 68, 0.4);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border: 1px solid rgba(0, 188, 212, 0.1);
+            border-radius: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            border-color: rgba(0, 188, 212, 0.3);
+        }
+
+        .faq-item[open] {
+            background: rgba(26, 34, 68, 0.6);
+            border-color: rgba(0, 188, 212, 0.3);
+        }
+
+        .faq-item summary {
+            padding: 1.25rem 1.5rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq-item summary::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--teal-primary);
+            transition: transform 0.3s ease;
+            flex-shrink: 0;
+            margin-left: 1rem;
+        }
+
+        .faq-item[open] summary::after {
+            content: '−';
+        }
+
+        .faq-item p {
+            padding: 0 1.5rem 1.25rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
         /* How It Works */
         .how-it-works {
             padding: 6rem 5%;
@@ -886,6 +1076,7 @@
     </div>
 
     <!-- Navigation -->
+    <header>
     <nav>
         <div class="nav-container">
             <div class="logo">ZooMinder</div>
@@ -897,7 +1088,9 @@
             </ul>
         </div>
     </nav>
+    </header>
 
+    <main>
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-container">
@@ -914,7 +1107,7 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
                 </div>
             </div>
             <div class="hero-image aos-init aos-animate" data-aos="fade-left">
-                <img src="intro.png" alt="ZooMinder - Pet Medication Reminder App">
+                <img src="intro.png" alt="ZooMinder - Pet Medication Reminder App" loading="lazy">
             </div>
         </div>
     </section>
@@ -973,69 +1166,6 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
                 <h3>Secure & Private</h3>
                 <p>Your data is protected and private.</p>
             </div>
-        </div>
-    </section>
-
-    <!-- Premium Section -->
-    <section id="premium" class="premium" style="display: none;">
-        <div class="premium-container aos-init aos-animate" data-aos="zoom-in">
-            <span class="premium-badge">Premium</span>
-            <h2>Upgrade for <span class="gradient-text">Unlimited</span> Everything</h2>
-            <p>Remove all limits. Manage as many pets and meds as you need.</p>
-
-            <div class="premium-features">
-                <div class="premium-item">
-                    <i class="fas fa-check-circle"></i>
-                    <div>
-                        <h4>Unlimited Pets</h4>
-                        <p>Register and manage unlimited pet profiles</p>
-                    </div>
-                </div>
-
-                <div class="premium-item">
-                    <i class="fas fa-check-circle"></i>
-                    <div>
-                        <h4>Unlimited Medications</h4>
-                        <p>Track unlimited medications for each pet</p>
-                    </div>
-                </div>
-
-                <div class="premium-item">
-                    <i class="fas fa-check-circle"></i>
-                    <div>
-                        <h4>Advanced Notifications</h4>
-                        <p>Customizable alerts and reminder settings</p>
-                    </div>
-                </div>
-
-                <div class="premium-item">
-                    <i class="fas fa-check-circle"></i>
-                    <div>
-                        <h4>Complete History</h4>
-                        <p>Unlimited access to medication history and reports</p>
-                    </div>
-                </div>
-
-                <div class="premium-item">
-                    <i class="fas fa-check-circle"></i>
-                    <div>
-                        <h4>Cloud Sync</h4>
-                        <p>Sync your data securely across all your devices</p>
-                    </div>
-                </div>
-
-                <div class="premium-item">
-                    <i class="fas fa-check-circle"></i>
-                    <div>
-                        <h4>Premium Support</h4>
-                        <p>Priority customer support when you need help</p>
-                    </div>
-                </div>
-            </div>
-
-            <a href="#" class="btn btn-primary">
-                <i class="fas fa-crown"></i> Upgrade to Premium
-            </a>
         </div>
     </section>
 
@@ -1101,6 +1231,40 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
         </div>
     </section>
 
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Frequently Asked <span class="gradient-text">Questions</span></h2>
+            <p>Everything you need to know about ZooMinder</p>
+        </div>
+        <div class="faq-list">
+            <details class="faq-item" data-aos="fade-up">
+                <summary>Is ZooMinder free to use?</summary>
+                <p>Yes! ZooMinder is free to download and use with cloud sync included for all users. The free plan includes 1 pet, 1 medication per pet, basic reminders, and 7 days of history. For unlimited pets, medications, and full history, you can upgrade to Premium for $2/month.</p>
+            </details>
+            <details class="faq-item" data-aos="fade-up">
+                <summary>Can I set medication reminders for multiple pets?</summary>
+                <p>Absolutely. With ZooMinder Premium, you can add unlimited pets and set individual medication schedules for each one. The free plan supports 1 pet to get you started.</p>
+            </details>
+            <details class="faq-item" data-aos="fade-up">
+                <summary>What types of medications and treatments can I track?</summary>
+                <p>You can track any type of pet medication or treatment — daily pills, monthly flea and tick prevention, weekly supplements, post-surgery medications, insulin injections, and more. Each medication gets its own custom schedule.</p>
+            </details>
+            <details class="faq-item" data-aos="fade-up">
+                <summary>Is my pet's data secure?</summary>
+                <p>Yes. All users get encrypted cloud sync so your data is backed up and accessible across devices, while always staying protected and private.</p>
+            </details>
+            <details class="faq-item" data-aos="fade-up">
+                <summary>Which devices does ZooMinder support?</summary>
+                <p>ZooMinder is currently available on Android via the Google Play Store. We're focused on making the Android experience great before expanding to other platforms.</p>
+            </details>
+            <details class="faq-item" data-aos="fade-up">
+                <summary>How do I track my pet's medication history?</summary>
+                <p>ZooMinder automatically logs every time you confirm a dose. Free users can view the last 7 days of history. Premium users get complete, unlimited history so you can share accurate records with your vet.</p>
+            </details>
+        </div>
+    </section>
+
     <!-- Early Access Section -->
     <section id="early-access" class="premium">
         <div class="premium-container aos-init" data-aos="zoom-in">
@@ -1156,6 +1320,8 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
             </div>
         </div>
     </section>
+
+    </main>
 
     <!-- Footer -->
     <footer>
@@ -1276,9 +1442,9 @@ ZooMinder helps you manage your pet's medications and treatments with smart remi
 
 
     <!-- Pricing Explanation Dialog -->
-    <dialog id="pricingDialog" style="max-width: 480px; width: 90%; background: #0f1535; border: 1px solid rgba(0, 188, 212, 0.3); border-radius: 20px; padding: 2rem; color: #fff; backdrop-filter: blur(20px);">
+    <dialog id="pricingDialog" aria-labelledby="pricingDialogTitle" style="max-width: 480px; width: 90%; background: #0f1535; border: 1px solid rgba(0, 188, 212, 0.3); border-radius: 20px; padding: 2rem; color: #fff; backdrop-filter: blur(20px);">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
-            <h3 style="margin: 0; font-size: 1.3rem; color: #fff;">Why do we charge for it? <span style="font-size: 1.2rem;">🤔</span></h3>
+            <h3 id="pricingDialogTitle" style="margin: 0; font-size: 1.3rem; color: #fff;">Why do we charge for it? <span style="font-size: 1.2rem;">🤔</span></h3>
             <button onclick="closePricingDialog()" style="background: none; border: none; color: var(--text-secondary); font-size: 1.5rem; cursor: pointer; padding: 0; line-height: 1;">&times;</button>
         </div>
         <div style="color: var(--text-secondary); line-height: 1.7; font-size: 0.95rem;">
